@@ -1,0 +1,15 @@
+{
+  "build": "4b9x-3fbb86",
+  "stack": [
+    "lua",
+    "java",
+    "bash"
+  ],
+  "flags": {
+    "core": false,
+    "utils": true,
+    "misc": true
+  },
+  "revision": 770,
+  "rev": "736c-9b0f"
+}
